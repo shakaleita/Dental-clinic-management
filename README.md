@@ -1,5 +1,11 @@
 # Dental Clinic Management
 
+<!-- DS9-discovery -->
+**Dental clinic management software in C# — source code, local demo and automated tests.**
+
+Dental treatment estimates, itemised pricing and discount calculation in a local demonstration. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **Treatment estimates deserve exact arithmetic.**
 
