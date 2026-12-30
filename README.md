@@ -1,5 +1,7 @@
 # Dental Clinic Management
 
+[العربية](README.ar.md) · English edition
+
 <!-- DS9-discovery -->
 **Dental clinic management software in C# — source code, local demo and automated tests.**
 
