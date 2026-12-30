@@ -2,6 +2,10 @@
 
 # إدارة عيادات الأسنان
 
+
+![مخطط آلية عمل Dental Clinic](docs/portfolio-cover.svg)
+
+
 **الحلول الرقمية 9 | مختبر هندسة البرمجيات**
 
 [النسخة الإنجليزية](README.md) · [الشفرة المصدرية](https://github.com/shakaleita/Dental-clinic-management) · [تحميل المشروع](https://github.com/shakaleita/Dental-clinic-management/archive/refs/heads/main.zip) · [نتائج الاختبارات](https://github.com/shakaleita/Dental-clinic-management/actions)
